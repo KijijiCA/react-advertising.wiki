@@ -1,31 +1,32 @@
 ## Contents
 
-* [Demo](#demo)
-* [Overview](#overview)
-* [Global GPT Configuration](#global-gpt-configuration)
-  * [Path](#path)
-  * [Targeting](#targeting)
-  * [Size Mappings](#size-mappings)
-  * [Custom Events](#custom-events)
-* [Global Prebid Configuration](#global-prebid-configuration)
-* [Slot GPT Configuration](#slot-gpt-configuration)
-  * [ID](#id)
-  * [Slot Path](#slot-path)
-  * [Collapse Empty Div](#collapse-empty-div)
-  * [Slot Targeting](#slot-targeting)
-  * [Sizes](#sizes)
-  * [Size Mapping Name](#size-mapping-name)
-* [Out of page slot GPT Configuration](#out-of-page-slot-gpt-configuration)
-  * [ID](#id)
-* [Slot Prebid Configuration](#slot-prebid-configuration)
-  * [Prebid Media Types](#prebid-media-types)
-  * [Bids](#bids)
-    * [Bidder](#bidder)
-    * [Bid Parameters](#bid-parameters)
+- [Demo](#demo)
+- [Overview](#overview)
+- [Global GPT Configuration](#global-gpt-configuration)
+  - [Path](#path)
+  - [Targeting](#targeting)
+  - [Size Mappings](#size-mappings)
+  - [Custom Events](#custom-events)
+- [Global Prebid Configuration](#global-prebid-configuration)
+- [Slot GPT Configuration](#slot-gpt-configuration)
+  - [ID](#id)
+  - [Slot Path](#slot-path)
+  - [Collapse Empty Div](#collapse-empty-div)
+  - [Slot Targeting](#slot-targeting)
+  - [Sizes](#sizes)
+  - [Size Mapping Name](#size-mapping-name)
+- [Out of page slot GPT Configuration](#out-of-page-slot-gpt-configuration)
+  - [ID](#id)
+- [Slot Prebid Configuration](#slot-prebid-configuration)
+  - [Prebid Media Types](#prebid-media-types)
+  - [Bids](#bids)
+    - [Bidder](#bidder)
+    - [Bid Parameters](#bid-parameters)
 
 ## Demo
 
-You can check if your configuration is valid online in our [react-advertising config validator](https://7ml075xoz1.codesandbox.io):
+You can check if your configuration is valid online in our
+[react-advertising config validator](https://7ml075xoz1.codesandbox.io):
 
 [![Screenshot of config validator on CodeSandbox.io](images/React-Advertising-Config-Validator-Screenshot.png "Screenshot of config validator")](https://7ml075xoz1.codesandbox.io)
 
@@ -125,7 +126,7 @@ You can also paths for individual slots (see section [Slot Path](#slot-path) in 
 
 ```javascript
 const config = {
-  path: "/19968336/header-bid-tag"
+  path: "/19968336/header-bid-tag",
 };
 ```
 
@@ -147,8 +148,8 @@ in section “Slot GPT Configuration” below).
 ```javascript
 const config = {
   targeting: {
-    gender: "female"
-  }
+    gender: "female",
+  },
 };
 ```
 
@@ -167,10 +168,10 @@ The object's keys are the size mapping names referenced from the configuration o
 
 The object's values are arrays of objects with two properties:
 
-* `viewPortSize`: The target view port size of the size mapping; array with two numbers for width and height
-* `sizes`: Array of ad sizes to be displayed in this view port; array of arrays with two numbers for width and height
-  * ⚠️ **important:** this needs to be an array, even if you have only one ad size to display for this viewport size
-  * If you want to display no ads for this size, specify an empty array (`[]`)
+- `viewPortSize`: The target view port size of the size mapping; array with two numbers for width and height
+- `sizes`: Array of ad sizes to be displayed in this view port; array of arrays with two numbers for width and height
+  - ⚠️ **important:** this needs to be an array, even if you have only one ad size to display for this viewport size
+  - If you want to display no ads for this size, specify an empty array (`[]`)
 
 **Type**: Object
 
@@ -183,32 +184,36 @@ const config = {
       {
         // no ads default (mobile phones)
         viewPortSize: [0, 0],
-        sizes: []
+        sizes: [],
       },
       {
         // tablets
         viewPortSize: [640, 60],
-        sizes: [[468, 60]]
+        sizes: [[468, 60]],
       },
       {
         // desktop
         viewPortSize: [1000, 250],
-        sizes: [[800, 250], [970, 250]]
-      }
-    ]
-  }
+        sizes: [
+          [800, 250],
+          [970, 250],
+        ],
+      },
+    ],
+  },
 };
 ```
 
 The example above defines the following sizes:
 
-* If less than 640 pixels screen width or less than 60 pixels screen height are available, display no ads (using `[0, 0]` acts as a default that is used if no other sizes fix
-* If at least 640 x 60 pixels are available, display a full size banner (468 x 60 pixels)
-* If at least 1000 x 250 pixels are available, display a billboard (800 x 250 *or* 970 x 250, whichever is available and yields more revenue)
+- If less than 640 pixels screen width or less than 60 pixels screen height are available, display no ads (using
+  `[0, 0]` acts as a default that is used if no other sizes fix
+- If at least 640 x 60 pixels are available, display a full size banner (468 x 60 pixels)
+- If at least 1000 x 250 pixels are available, display a billboard (800 x 250 _or_ 970 x 250, whichever is available and
+  yields more revenue)
 
-**See also**:
-[Build Responsive Ads](https://support.google.com/dfp_premium/answer/3423562?visit_id=1-636644784470043770-1893849263)
-(Google DoubleClick for Publishers documentation)
+**See also**: [Build Responsive Ads](https://support.google.com/admanager/answer/3423562) (Google Ad Manager
+documentation)
 
 ### Custom Events
 
@@ -228,9 +233,9 @@ ad server. This is useful, for example, to set the page's background color to ma
 const config = {
   customEvents: {
     blueBackground: {
-      eventMessagePrefix: "BlueBackground:"
-    }
-  }
+      eventMessagePrefix: "BlueBackground:",
+    },
+  },
 };
 ```
 
@@ -256,8 +261,8 @@ const config = {
   prebid: {
     bidderTimeout: 1500,
     priceGranularity: "high",
-    bidderSequence: "fixed"
-  }
+    bidderSequence: "fixed",
+  },
 };
 ```
 
@@ -289,9 +294,9 @@ the _id_ prop of the [[AdvertisingSlot|API#advertisingslot]] component.
 const config = {
   outOfPageSlots: [
     {
-      id: "div-gpt-ad-oop-0"
-    }
-  ]
+      id: "div-gpt-ad-oop-0",
+    },
+  ],
 };
 ```
 
@@ -320,9 +325,9 @@ the _id_ prop of the [[AdvertisingSlot|API#advertisingslot]] component.
 const config = {
   slots: [
     {
-      id: "div-gpt-ad-1460505748561-0"
-    }
-  ]
+      id: "div-gpt-ad-1460505748561-0",
+    },
+  ],
 };
 ```
 
@@ -343,9 +348,9 @@ is used. You _must_ have either a slot specific or global ad unit path.
 const config = {
   slots: [
     {
-      path: "'/19968336/header-bid-tag-0"
-    }
-  ]
+      path: "'/19968336/header-bid-tag-0",
+    },
+  ],
 };
 ```
 
@@ -359,8 +364,8 @@ Use this to remove div elements from the DOM when the ad server has no matching 
 
 The value is an array of one or two booleans, which determine the collapsing of empty div elements as follows:
 
-* _First bool_: Whether to collapse the slot if no ad is returned
-* _Second bool_: Whether to collapse the slot even before an ad is fetched; ignored if collapse is not true
+- _First bool_: Whether to collapse the slot if no ad is returned
+- _Second bool_: Whether to collapse the slot even before an ad is fetched; ignored if collapse is not true
 
 **Type**: Array of booleans
 
@@ -370,9 +375,9 @@ The value is an array of one or two booleans, which determine the collapsing of 
 const config = {
   slots: [
     {
-      collapseEmptyDiv: [true, false]
-    }
-  ]
+      collapseEmptyDiv: [true, false],
+    },
+  ],
 };
 ```
 
@@ -399,10 +404,10 @@ const config = {
   slots: [
     {
       targeting: {
-        age: 27
-      }
-    }
-  ]
+        age: 27,
+      },
+    },
+  ],
 };
 ```
 
@@ -432,9 +437,9 @@ _One size (array with width and height)_
 const config = {
   slots: [
     {
-      sizes: [320, 50]
-    }
-  ]
+      sizes: [320, 50],
+    },
+  ],
 };
 ```
 
@@ -444,9 +449,9 @@ _Multiple sizes_
 const config = {
   slots: [
     {
-      sizes: ["fluid", [300, 250], [320, 50], [320, 100]]
-    }
-  ]
+      sizes: ["fluid", [300, 250], [320, 50], [320, 100]],
+    },
+  ],
 };
 ```
 
@@ -499,8 +504,8 @@ const config = {
 
 An array of Prebid configuration objects, which are explained in the following sub-sections.
 
-**Note**: In most cases, one Prebid config per slot will be sufficient (specify an array with just one object); you
-only need multiple ones if you have different bidders per media types configuration.
+**Note**: In most cases, one Prebid config per slot will be sufficient (specify an array with just one object); you only
+need multiple ones if you have different bidders per media types configuration.
 
 **Required**
 
@@ -531,14 +536,17 @@ const config = {
           mediaTypes: [
             {
               banner: {
-                sizes: [[300, 250], [300, 600]]
-              }
-            }
-          ]
-        }
-      ]
-    }
-  ]
+                sizes: [
+                  [300, 250],
+                  [300, 600],
+                ],
+              },
+            },
+          ],
+        },
+      ],
+    },
+  ],
 };
 ```
 
@@ -569,14 +577,14 @@ const config = {
             {
               bidder: "appnexus",
               params: {
-                placementId: "10433394"
-              }
-            }
-          ]
-        }
-      ]
-    }
-  ]
+                placementId: "10433394",
+              },
+            },
+          ],
+        },
+      ],
+    },
+  ],
 };
 ```
 
