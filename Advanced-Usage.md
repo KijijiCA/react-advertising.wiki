@@ -29,14 +29,25 @@ to individual slots. If the option is at the root, all ad slots will be filled a
 if you enable it per slot, only those ads are filled when they enter the view port, all other ads are filled as soon as
 the container div element is rendered.
 
-You can also configure the lazy loading to happen in advance, _before_ the slot is actually in the viewport, when it is
+[See demo on CodeSandbox](https://codesandbox.io/s/gpt-lazy-loading-9vvre):
+
+[![Screenshot of demo on CodeSandbox.io](images/React-Advertising-CodeSandbox-Lazy-Loading-Demo-Screenshot.png "Screenshot of demo on CodeSandbox")](https://codesandbox.io/s/gpt-lazy-loading-9vvre)
+
+### What Are Advanced Options for Lazy Loading?
+
+Similar to the [built-in lazy loading feature of GTP](https://developers.google.com/publisher-tag/samples/lazy-loading),
+you can also configure the lazy loading to happen in advance, _before_ the slot is actually in the viewport, when it is
 a specific distance away, and you can configure a longer distance for mobile devices.
 
 Refer to the [[Configuration]] page for details.
 
-[See demo on CodeSandbox](https://codesandbox.io/s/gpt-lazy-loading-9vvre):
+### Why Not Use the Built-in Lazy Loading of GPT?
 
-[![Screenshot of demo on CodeSandbox.io](images/React-Advertising-CodeSandbox-Lazy-Loading-Demo-Screenshot.png "Screenshot of demo on CodeSandbox")](https://codesandbox.io/s/gpt-lazy-loading-9vvre)
+There are two advantages to using the lazy loading of _react-advertising_ over the
+[built-in lazy loading feature of GTP](https://developers.google.com/publisher-tag/samples/lazy-loading):
+
+- **It works with Prebid ads** – GPT's lazy loading doesn't
+- **You can configure lazy loading individually for each slot** – this is not supported by GPT, only global setting
 
 ## Passing Configuration Asynchronously
 
