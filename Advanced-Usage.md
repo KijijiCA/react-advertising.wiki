@@ -34,6 +34,10 @@ a specific distance away, and you can configure a longer distance for mobile dev
 
 Refer to the [[Configuration]] page for details.
 
+[See demo on CodeSandbox](https://codesandbox.io/s/gpt-lazy-loading-9vvre):
+
+<iframe src="https://codesandbox.io/embed/gpt-lazy-loading-9vvre?fontsize=14&hidenavigation=1&theme=dark&view=preview" style="width:100%; height:500px; border:0; border-radius: 4px; overflow:hidden;" title="GPT Lazy Loading" allow="accelerometer; ambient-light-sensor; camera; encrypted-media; geolocation; gyroscope; hid; microphone; midi; payment; usb; vr; xr-spatial-tracking" sandbox="allow-forms allow-modals allow-popups allow-presentation allow-same-origin allow-scripts"></iframe>
+
 ## Passing Configuration Asynchronously
 
 🎁 **since version [1.1.0](https://github.com/technology-ebay-de/react-advertising/releases/tag/1.1.0)**
