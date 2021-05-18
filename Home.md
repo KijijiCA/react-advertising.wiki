@@ -1,3 +1,5 @@
+![Hero Image: React Advertising – New! 4.0.0](images/React-Advertising-Hero.png "Screenshot of demo on CodeSandbox")
+
 _React-advertising_ is a library for display ads in [React](https://reactjs.org) applications.
 
 To use it, you need to have a [Google Ad Manager](https://admanager.google.com/) account set up to deliver display ads
