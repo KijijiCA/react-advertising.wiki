@@ -57,7 +57,7 @@ Instead of rendering your
 <a href="https://github.com/technology-ebay-de/react-advertising/wiki/API#advertisingprovider">AdvertisingProvider</a>
 component with a configuration prop, you can choose to omit the config prop.
 
-## Why is this useful?
+### Why is this useful?
 
 In some cases, you may want not have your ad config ready when the page is initially loaded, perhaps because you are
 fetching it asynchronously from a service. In this case, you wouldn't want to block the whole page from being shown to
@@ -78,7 +78,7 @@ When the `AdvertisingProvider` receives a new `config` prop, it will automatical
 up again with the updated configuration, causing all the ad slots in the container to get refreshed with new ads
 according to the new config.
 
-## Why is this useful?
+### Why is this useful?
 
 Targeting parameters may change due to user interactions, for example when the user logs in, you now know a lot more
 about them than before. Your ads will yield more revenue with this additional information, which you want to pass as
