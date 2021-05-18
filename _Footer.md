@@ -1,1 +1,1 @@
-Copyright © 2020 mobile.de GmbH
+Copyright © 2021 mobile.de GmbH
