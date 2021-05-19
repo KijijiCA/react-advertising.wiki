@@ -7,6 +7,7 @@
   - [Targeting](#targeting)
   - [Size Mappings](#size-mappings)
   - [Custom Events](#custom-events)
+  - [Lazy Loading](#lazy-loading)
 - [Global Prebid Configuration](#global-prebid-configuration)
 - [Slot GPT Configuration](#slot-gpt-configuration)
   - [ID](#id)
@@ -276,7 +277,7 @@ const config = {
 };
 ```
 
-**See also**: [[Section “Lazy Loading”|Advanced Usage#lazy-loading]] on “Advanced Usage”.
+**See also**: [[Section “Lazy Loading”|Advanced Usage#lazy-loading]] on page “Advanced Usage”.
 
 ## Global Prebid Configuration
 
