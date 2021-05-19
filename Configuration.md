@@ -42,7 +42,7 @@ const config = {
   // global ad unit path, used if not specified in a slot (string)
   path,
 
-  // global GPT targeting parameters (object)
+  // global GPT targeting parameters and other key-values (object)
   targeting,
 
   // GPT size mapping definitions (object)
@@ -50,6 +50,9 @@ const config = {
 
   // global Prebid configuration (object)
   prebid,
+
+  // Turn use of Prebid on or off (boolean)
+  usePrebid,
 
   // configuration of custom events dispatched by the creatives (object)
   customEvents,
@@ -74,7 +77,7 @@ const config = {
       // configuration for removing empty slots
       collapseEmptyDivs,
 
-      // targeting parameters specific to the slot
+      // targeting parameters and other key-values specific to the slot
       targeting,
 
       // slot size configuration for GPT
@@ -134,7 +137,8 @@ const config = {
 
 `config.targeting`
 
-An object of arbitrary parameters that are used to define global targeting parameters for the slots using
+An object of arbitrary parameters that are used to define global targeting parameters (also called key-values) for the
+slots using
 [pubads.setTargeting](https://developers.google.com/doubleclick-gpt/reference#googletag.PubAdsService_setTargeting) of
 the GPT API.
 
@@ -269,6 +273,14 @@ const config = {
 **See also**: [pbjs.setConfig](http://prebid.org/dev-docs/publisher-api-reference.html#module_pbjs.setConfig) (Prebid.js
 API reference)
 
+`config.usePrebid`
+
+Optional, for rare use cases – allows you to control if Prebid is used or not.
+
+Note that _react-advertising_ automatically detects if the Prebid.js library has been loaded or not and enables Prebid
+accordingly, so usually, you **do not** have to set this yourself. It is intended for rare use cases where you don't
+want _react-advertising_ to use Prebid, even though Prebid.js has been loaded.
+
 ## Out of page slot GPT Configuration
 
 `config.outOfPageSlots`
@@ -389,7 +401,7 @@ const config = {
 
 `config.slots.targeting`
 
-An object of arbitrary parameters that are used to define targeting parameters for the slot using
+An object of arbitrary parameters that are used to define targeting parameters (key-values) for the slot using
 [slot.setTargeting](https://developers.google.com/doubleclick-gpt/reference#googletag.Slot_setTargeting) of the GPT API.
 
 Note that you can also define global targeting parameters for all slots (see section [Targeting](#targeting) in section
