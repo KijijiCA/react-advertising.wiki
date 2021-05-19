@@ -16,6 +16,7 @@
   - [Slot Targeting](#slot-targeting)
   - [Sizes](#sizes)
   - [Size Mapping Name](#size-mapping-name)
+  - [Lazy Loading](#lazy-loading-1)
 - [Out of Page Slot GPT Configuration](#out-of-page-slot-gpt-configuration)
   - [ID](#id-1)
 - [Slot Prebid Configuration](#slot-prebid-configuration)
@@ -542,6 +543,58 @@ const config = {
 ```
 
 **See also**: [Size Mappings](#size-mappings)
+
+### Lazy Loading
+
+“Lazy loading” is a performance optimization technique to improve the page speed of your website. For more information
+and a code sandbox demo, refer to [[section “Lazy Loading”|Advanced Usage#lazy-loading]] on page “Advanced Usage”.
+
+`config.slots.enableLazyLoad`
+
+**Type**: Boolean or object
+
+If you set `enableLazyLoad` to boolean value `true`, simple lazy loading is used for this slot, i.e. the slot is filled
+with an ad as soon as it is scrolled into the browser viewport.
+
+For advanced configuration, you can also specify an object, with the following properties:
+
+- `marginPercent`: number; use this to add a margin to fill the ad slot before it moves into the browser's viewport;
+  this is a percentage of the current viewport height – for example, if you want to fill the ad slot when it is half a
+  viewport away from becoming visible, specify value `50`
+- `mobileScaling`: number; on mobile devices (phones), users tend to scroll through a page more quickly, so it makes
+  sense to set a higher margin percentage for these users; the `mobileScaling` value is a factor in reference to the
+  `marginPercent` – example: to fill the slot when it is one viewport away from becoming visible on phones and half a
+  viewport on desktop browsers, specify `marginPercent: 50` and `mobileScaling: 2`
+
+**Examples**:
+
+```javascript
+// basic configuration:
+// fill ad slots when they enter the browser viewport
+const config = {
+  slots: [
+    {
+      enableLazyLoad: true,
+    },
+  ],
+};
+
+// advanced configuration:
+// fill ad slots when they are half a viewport height away on
+// a desktop browser or one viewport height away on a mobile phone
+const config = {
+  slots: [
+    {
+      enableLazyLoad: {
+        marginPercent: 50,
+        mobileScaling: 2,
+      },
+    },
+  ],
+};
+```
+
+**See also**: [[Section “Lazy Loading”|Advanced Usage#lazy-loading]] on page “Advanced Usage”.
 
 ## Out of Page Slot GPT Configuration
 
