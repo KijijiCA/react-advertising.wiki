@@ -16,8 +16,8 @@
   - [Slot Targeting](#slot-targeting)
   - [Sizes](#sizes)
   - [Size Mapping Name](#size-mapping-name)
-- [Out of page slot GPT Configuration](#out-of-page-slot-gpt-configuration)
-  - [ID](#id)
+- [Out of Page Slot GPT Configuration](#out-of-page-slot-gpt-configuration)
+  - [ID](#id-1)
 - [Slot Prebid Configuration](#slot-prebid-configuration)
   - [Prebid Media Types](#prebid-media-types)
   - [Bids](#bids)
@@ -255,7 +255,7 @@ const config = {
 ### Lazy Loading
 
 “Lazy loading” is a performance optimization technique to improve the page speed of your website. For more information
-and a code sandbox demo, refer to [[Section “Lazy Loading”|Advanced Usage#lazy-loading]] on page “Advanced Usage”.
+and a code sandbox demo, refer to [[section “Lazy Loading”|Advanced Usage#lazy-loading]] on page “Advanced Usage”.
 
 `config.enableLazyLoad`
 
@@ -339,37 +339,6 @@ want _react-advertising_ to use Prebid, even though Prebid.js has been loaded.
 ```javascript
 const config = {
   usePrebid: false,
-};
-```
-
-## Out of page slot GPT Configuration
-
-`config.outOfPageSlots`
-
-An array of slot config objects, which are explained in the following sub-sections.
-
-**Type**: Array of objects
-
-### ID
-
-`config.outOfPageSlots.id`
-
-The element ID of the div in your HTML code that is filled with the creative from the ad server. This ID corresponds to
-the _id_ prop of the [[AdvertisingSlot|API#advertisingslot]] component.
-
-**Required**
-
-**Type**: String
-
-**Example**:
-
-```javascript
-const config = {
-  outOfPageSlots: [
-    {
-      id: "div-gpt-ad-oop-0",
-    },
-  ],
 };
 ```
 
@@ -573,6 +542,37 @@ const config = {
 ```
 
 **See also**: [Size Mappings](#size-mappings)
+
+## Out of Page Slot GPT Configuration
+
+`config.outOfPageSlots`
+
+An array of slot config objects, which are explained in the following sub-sections.
+
+**Type**: Array of objects
+
+### ID
+
+`config.outOfPageSlots.id`
+
+The element ID of the div in your HTML code that is filled with the creative from the ad server. This ID corresponds to
+the _id_ prop of the [[AdvertisingSlot|API#advertisingslot]] component.
+
+**Required**
+
+**Type**: String
+
+**Example**:
+
+```javascript
+const config = {
+  outOfPageSlots: [
+    {
+      id: "div-gpt-ad-oop-0",
+    },
+  ],
+};
+```
 
 ## Slot Prebid Configuration
 
