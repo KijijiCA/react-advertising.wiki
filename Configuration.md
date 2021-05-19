@@ -26,7 +26,7 @@
 ## Demo
 
 You can check if your configuration is valid online in our
-[react-advertising config validator](https://7ml075xoz1.codesandbox.io):
+[react-advertising config validator](https://7ml075xoz1.csb.app/):
 
 [![Screenshot of config validator on CodeSandbox.io](images/React-Advertising-Config-Validator-Screenshot.png "Screenshot of config validator")](https://7ml075xoz1.codesandbox.io)
 
@@ -57,13 +57,8 @@ const config = {
   // configuration of custom events dispatched by the creatives (object)
   customEvents,
 
-  // array of outOfPageSlot configurations
-  outOfPageSlots: [
-    {
-      // outOfPageSlot ID
-      id
-    }
-  ],
+  // configuration to lazy load all ads (boolean or object)
+  enableLazyLoad,
 
   // array of slot configurations
   slots: [
@@ -86,6 +81,9 @@ const config = {
       // slot size configuration for GPT
       sizeMappingName,
 
+      // configuration to lazy load this ad slot (boolean or object)
+      enableLazyLoad,
+
       // array with slot's Prebid configuration objects
       prebid: [
         {
@@ -99,13 +97,21 @@ const config = {
               bidder,
 
               // object with bidder-specific config
-              params
-            }
-          ]
-        }
-      ]
-    }
-  ]
+              params,
+            },
+          ],
+        },
+      ],
+    },
+  ],
+
+  // array of outOfPageSlot configurations
+  outOfPageSlots: [
+    {
+      // outOfPageSlot ID
+      id,
+    },
+  ],
 };
 ```
 
@@ -245,6 +251,33 @@ const config = {
 
 **See also**: [[Custom Events]]
 
+### Lazy Loading
+
+`config.enableLazyLoad`
+
+**Type**: Booelan or object
+
+**Examples**:
+
+```javascript
+// fill ad slots when the are entering the browser viewport
+const config = {
+  enableLazyLoad: true,
+};
+
+// advanced configuration:
+// fill ad slots when they are half a viewport height way on
+// a desktop browser or one viewport height away on a mobile phone
+const config = {
+  enableLazyLoad: {
+    marginPercent: 50,
+    mobileScaling: 2,
+  },
+};
+```
+
+**See also**: [[Section “Lazy Loading”|Advanced Usage#lazy-loading]] on “Advanced Usage”.
+
 ## Global Prebid Configuration
 
 `config.prebid`
@@ -287,7 +320,7 @@ want _react-advertising_ to use Prebid, even though Prebid.js has been loaded.
 
 ```javascript
 const config = {
-  usePrebid: false
+  usePrebid: false,
 };
 ```
 
@@ -496,25 +529,28 @@ configured in the [global GPT configuration](#size-mappings).
 const config = {
   slots: [
     {
-      sizeMappingName: "pageheader"
-    }
+      sizeMappingName: "pageheader",
+    },
   ],
   sizeMappings: {
     pageheader: [
       {
         viewPortSize: [0, 0],
-        sizes: []
+        sizes: [],
       },
       {
         viewPortSize: [640, 60],
-        sizes: [[468, 60]]
+        sizes: [[468, 60]],
       },
       {
         viewPortSize: [1000, 250],
-        sizes: [[800, 250], [970, 250]]
-      }
-    ]
-  }
+        sizes: [
+          [800, 250],
+          [970, 250],
+        ],
+      },
+    ],
+  },
 };
 ```
 
