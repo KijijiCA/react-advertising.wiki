@@ -1,7 +1,7 @@
 ## Contents
 
 - [Lazy Loading](#lazy-loading)
-- [Passing the Configuration Asynchronously](#passing-the-configuration-asynchronously)
+- [Passing the Configuration Asynchronously](#passing-configuration-asynchronously)
 - [Updating the Configuration After Initial Rendering](#updating-the-configuration-after-initial-rendering)
 
 ## Lazy Loading

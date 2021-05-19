@@ -21,7 +21,7 @@ You can view a demo of this library online on _CodeSandbox_:
 - [[Internet Explorer 11 Compatibility]]
 - [[Advanced Usage]]
   - [[Lazy Loading|Advanced Usage#lazy-loading]]
-  - [[Passing the Configuration Asynchronously|Advanced Usage#passing-the-configuration-asynchronously]]
+  - [[Passing the Configuration Asynchronously|Advanced Usage#passing-configuration-asynchronously]]
   - [[Updating the Configuration After Initial Rendering|Advanced Usage#updating-the-configuration-after-initial-rendering]]
 - [[API]]
 - [[Configuration]]
