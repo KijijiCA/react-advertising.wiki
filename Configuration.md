@@ -63,7 +63,7 @@ const config = {
       // outOfPageSlot ID
       id
     }
-  ]
+  ],
 
   // array of slot configurations
   slots: [
@@ -211,7 +211,7 @@ const config = {
 The example above defines the following sizes:
 
 - If less than 640 pixels screen width or less than 60 pixels screen height are available, display no ads (using
-  `[0, 0]` acts as a default that is used if no other sizes fix
+  `[0, 0]` acts as a default that is used if no other sizes fix)
 - If at least 640 x 60 pixels are available, display a full size banner (468 x 60 pixels)
 - If at least 1000 x 250 pixels are available, display a billboard (800 x 250 _or_ 970 x 250, whichever is available and
   yields more revenue)
@@ -280,6 +280,16 @@ Optional, for rare use cases – allows you to control if Prebid is used or not.
 Note that _react-advertising_ automatically detects if the Prebid.js library has been loaded or not and enables Prebid
 accordingly, so usually, you **do not** have to set this yourself. It is intended for rare use cases where you don't
 want _react-advertising_ to use Prebid, even though Prebid.js has been loaded.
+
+**Type**: Object
+
+**Example**:
+
+```javascript
+const config = {
+  usePrebid: false
+};
+```
 
 ## Out of page slot GPT Configuration
 
@@ -432,7 +442,7 @@ const config = {
 `config.slots.sizes`
 
 Define one or more sizes for the ad slot. This is the size that is used in the ad request if no responsive size mapping
-is provided or the size of the viewport is smaller than the smallest size provided in the mapping.
+is provided, or the size of the viewport is smaller than the smallest size provided in the mapping.
 
 **Note:** More than one sizes is a DFP premium feature; if you use DoubleClick for Publishers Small Business, you can
 only specify one size.
@@ -497,7 +507,7 @@ const config = {
       },
       {
         viewPortSize: [640, 60],
-        sizes: [[468, 60]]]
+        sizes: [[468, 60]]
       },
       {
         viewPortSize: [1000, 250],
