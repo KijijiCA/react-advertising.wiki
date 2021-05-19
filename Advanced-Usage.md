@@ -39,7 +39,7 @@ Similar to the [built-in lazy loading feature of GTP](https://developers.google.
 you can also configure the lazy loading to happen in advance, _before_ the slot is actually in the viewport, when it is
 a specific distance away, and you can configure a longer distance for mobile devices.
 
-Refer to the [[Configuration]] page for details.
+Refer to the [[Configuration|Configuration#lazy-loading]] page for details.
 
 ### Why Not Use the Built-in Lazy Loading of GPT?
 
