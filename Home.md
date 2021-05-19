@@ -1,4 +1,4 @@
-![Hero Image: React Advertising – New! 4.0.0](images/React-Advertising-Hero.png "Screenshot of demo on CodeSandbox")
+![Hero Image: React Advertising – New! 4.0.0](images/React-Advertising-Hero.png "Hero Image: React Advertising – New! 4.0.0")
 
 _react-advertising_ is a library for display ads in [React](https://reactjs.org) applications.
 
@@ -20,6 +20,9 @@ You can view a demo of this library online on _CodeSandbox_:
 - [[Usage with Prebid]]
 - [[Internet Explorer 11 Compatibility]]
 - [[Advanced Usage]]
+  - [[Lazy Loading|Advanced Usage#lazy-loading]]
+  - [[Passing the Configuration Asynchronously|Advanced Usage#passing-the-configuration-asynchronously]]
+  - [[Updating the Configuration After Initial Rendering|Advanced Usage#updating-the-configuration-after-initial-rendering]]
 - [[API]]
 - [[Configuration]]
 - [[Custom Events]]
