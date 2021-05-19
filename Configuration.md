@@ -254,20 +254,37 @@ const config = {
 
 ### Lazy Loading
 
+“Lazy loading” is a performance optimization technique to improve the page speed of your website. For more information
+and a code sandbox demo, refer to [[Section “Lazy Loading”|Advanced Usage#lazy-loading]] on page “Advanced Usage”.
+
 `config.enableLazyLoad`
 
-**Type**: Booelan or object
+**Type**: Boolean or object
+
+If you set `enableLazyLoad` to boolean value `true`, simple lazy loading is used for all slots, i.e. the slots are
+filled with ads as soon as they are scrolled into the browser viewport.
+
+For advanced configuration, you can also specify an object, with the following properties:
+
+- `marginPercent`: number; use this to add a margin to fill the ad slots before they move into the browser's viewport;
+  this is a percentage of the current viewport height – for example, if you want to fill ad slots when they are half a
+  viewport away from becoming visible, specify value `50`
+- `mobileScaling`: number; on mobile devices (phones), users tend to scroll through a page more quickly, so it makes
+  sense to set a higher margin percentage for these users; the `mobileScaling` value is a factor in reference to the
+  `marginPercent` – example: to fill ad slots when they are one viewport away from becoming visible on phones and half a
+  viewport on desktop browsers, specify `marginPercent: 50` and `mobileScaling: 2`
 
 **Examples**:
 
 ```javascript
-// fill ad slots when the are entering the browser viewport
+// basic configuration:
+// fill ad slots when they enter the browser viewport
 const config = {
   enableLazyLoad: true,
 };
 
 // advanced configuration:
-// fill ad slots when they are half a viewport height way on
+// fill ad slots when they are half a viewport height away on
 // a desktop browser or one viewport height away on a mobile phone
 const config = {
   enableLazyLoad: {
