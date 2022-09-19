@@ -6,7 +6,7 @@ To use it, you need to have a [Google Ad Manager](https://admanager.google.com/)
 through [Google Publisher Tags](https://developers.google.com/publisher-tag/guides/get-started) (GPT)
 
 Optionally, _react-advertising_ supports use of real-time header bidding with
-[Prebid](http://prebid.org/overview/intro.html).
+[Prebid](http://prebid.org/overview/intro.html) and [Amazon TAM](https://aps.amazon.com/aps/transparent-ad-marketplace/). 
 
 ## Demo
 
