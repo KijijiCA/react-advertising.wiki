@@ -74,7 +74,7 @@ You can update your
 <a href="https://github.com/technology-ebay-de/react-advertising/wiki/API#advertisingprovider">AdvertisingProvider</a>
 by re-rendering it with a different configuration prop than before.
 
-When the `AdvertisingProvider` receives a new `config` prop, it will automatically tear down GPT and Prebid and set them
+When the `AdvertisingProvider` receives a new `config` prop, it will automatically tear down GPT and Prebid/Amazon TAM and set them
 up again with the updated configuration, causing all the ad slots in the container to get refreshed with new ads
 according to the new config.
 
