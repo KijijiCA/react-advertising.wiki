@@ -9,6 +9,7 @@
   - [Custom Events](#custom-events)
   - [Lazy Loading](#lazy-loading)
 - [Global Prebid Configuration](#global-prebid-configuration)
+- [Global Amazon TAM Configuration](#global-amazon-tam-configuration)
 - [Slot GPT Configuration](#slot-gpt-configuration)
   - [ID](#id)
   - [Slot Path](#slot-path)
@@ -343,6 +344,30 @@ want _react-advertising_ to use Prebid, even though Prebid.js has been loaded.
 ```javascript
 const config = {
   usePrebid: false,
+};
+```
+
+## Global Amazon TAM Configuration
+
+`config.aps`
+
+Allows you to specify global configuration options for apstag.js.
+
+Please refer to the
+[Amazon TAM documentation](https://ams.amazon.com/webpublisher/uam/docs/web-integration-documentation/integration-guide/javascript-guide/api-reference.html) for details on
+which options you can provide.
+
+**Type**: Object
+
+**Example**:
+
+```javascript
+const config = {
+  aps: {
+    pubID: "yourPubId",
+    bidTimeout: 2e3,
+    deals: true
+  },
 };
 ```
 
