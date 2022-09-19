@@ -18,6 +18,7 @@ You can view a demo of this library online on _CodeSandbox_:
 
 - [[Usage]]
 - [[Usage with Prebid]]
+- [[Usage with Amazon TAM]]
 - [[Internet Explorer 11 Compatibility]]
 - [[Advanced Usage]]
   - [[Lazy Loading|Advanced Usage#lazy-loading]]
