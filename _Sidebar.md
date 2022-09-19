@@ -1,6 +1,7 @@
 * [[Home]]
 * [[Usage]]
 * [[Usage with Prebid]]
+* [[Usage with Amazon TAM]]
 * [[Internet Explorer 11 Compatibility]]
 * [[Advanced Usage]]
 * [[API]]
