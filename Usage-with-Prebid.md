@@ -197,4 +197,4 @@ _style_ prop).
 
 ---
 
-← [[Usage]] | [[Internet Explorer 11 Compatibility]] →
+← [[Usage]] | [[Usage with Amazon TAM]] →
