@@ -34,7 +34,7 @@ You can check if your configuration is valid online in our
 
 ## Overview
 
-To configure Google Publisher Tags (GPT) and Prebid, you create one central configuration object which you pass as
+To configure Google Publisher Tags (GPT) and Prebid and/or Amazon TAM, you create one central configuration object which you pass as
 _config_ prop to the [[AdvertisingProvider|API#advertisingprovider]] component.
 
 The overall structure of your configuration is as follows:
@@ -49,6 +49,9 @@ const config = {
 
   // GPT size mapping definitions (object)
   sizeMappings,
+
+  // global Amazon TAM configuration (object)
+  aps,
 
   // global Prebid configuration (object)
   prebid,
