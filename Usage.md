@@ -1,5 +1,5 @@
 On this page, we'll explain the basic usage of _react-advertising_ with Google Publisher Tags (GPT). If you are using
-Prebid, skip ahead to the [[Usage with Prebid]] page.
+Prebid, skip ahead to the [[Usage with Prebid]] page or if you are using Amazon TAM, skip ahead to the [[Usage with Amazon TAM]] page.
 
 ## Contents
 
