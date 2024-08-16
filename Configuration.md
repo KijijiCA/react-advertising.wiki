@@ -371,6 +371,14 @@ const config = {
 };
 ```
 
+`config.useAPS`
+
+Allows you to enable or disable Amazon TAM globally. By default, Amazon TAM is enabled if you pass a valid config to `config.aps`. At present, there is no functionality in React Advertising to disable Amazon TAM at a slot level.
+
+Type: boolean
+
+
+
 ## Slot GPT Configuration
 
 `config.slots`
